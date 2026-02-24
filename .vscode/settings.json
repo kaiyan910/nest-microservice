@@ -1,0 +1,12 @@
+{
+	"editor.tabSize": 2,
+	"editor.codeActionsOnSave": {
+		"source.organizeImports.biome": "explicit",
+		"source.action.useSortedKeys.biome": "explicit",
+		"source.fixAll.biome": "always",
+		"source.biome": "explicit"
+	},
+	"editor.formatOnSave": true,
+	"notebook.defaultFormatter": null,
+	"editor.defaultFormatter": "biomejs.biome"
+}
